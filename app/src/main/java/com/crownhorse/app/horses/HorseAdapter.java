@@ -35,7 +35,7 @@ public class HorseAdapter extends RecyclerView.Adapter<HorseAdapter.ViewHolder> 
     public HorseAdapter(List<Horse> horses, String currentUid, OnHorseClickListener click,
                         OnHorseLongClickListener longClick,
                         OnBuyClickListener buyClick, OnNegotiateClickListener negotiateClick) {
-        this.horses = horses;
+         this.horses = horses;
         this.currentUid = currentUid;
         this.clickListener = click;
         this.longClickListener = longClick;

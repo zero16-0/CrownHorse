@@ -22,7 +22,7 @@ import com.google.firebase.firestore.ListenerRegistration;
 import java.util.ArrayList;
 import java.util.List;
 
-public class ChatListFragment extends Fragment {
+public class   ChatListFragment extends Fragment {
 
     private RecyclerView recyclerView;
     private ConversationAdapter adapter;

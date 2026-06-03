@@ -26,7 +26,7 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
 
     public ConversationAdapter(List<Conversation> conversations, String currentUid,
                                OnConversationClickListener listener) {
-        this.conversations = conversations;
+         this.conversations = conversations;
         this.currentUid = currentUid;
         this.listener = listener;
     }

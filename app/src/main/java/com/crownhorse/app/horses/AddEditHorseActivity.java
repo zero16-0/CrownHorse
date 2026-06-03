@@ -40,7 +40,7 @@ public class AddEditHorseActivity extends AppCompatActivity {
     private final HorseRepository repository = new HorseRepository();
 
     private final ActivityResultLauncher<String> imagePickerLauncher =
-            registerForActivityResult(new ActivityResultContracts.GetContent(), uri -> {
+             registerForActivityResult(new ActivityResultContracts.GetContent(), uri -> {
                 if (uri != null) {
                     selectedImageUri = uri;
                     Glide.with(this).load(uri).into(ivPhoto);

@@ -11,7 +11,7 @@ import com.crownhorse.app.repository.UserRepository;
 import com.google.android.material.snackbar.Snackbar;
 import com.google.firebase.auth.FirebaseAuth;
 
-public class RoleSelectActivity extends AppCompatActivity {
+public class  RoleSelectActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

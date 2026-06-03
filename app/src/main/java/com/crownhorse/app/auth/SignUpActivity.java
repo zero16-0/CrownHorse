@@ -1,4 +1,4 @@
-package com.crownhorse.app.auth;
+ package com.crownhorse.app.auth;
 
 import android.content.Intent;
 import android.os.Bundle;

@@ -24,7 +24,7 @@ public class CrownHorseFCMService extends FirebaseMessagingService {
     @Override
     public void onNewToken(@NonNull String token) {
         super.onNewToken(token);
-        String uid = FirebaseAuth.getInstance().getUid();
+         String uid = FirebaseAuth.getInstance().getUid();
         if (uid != null) {
             new UserRepository().saveFcmToken(uid, token);
         }

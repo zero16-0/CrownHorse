@@ -39,7 +39,7 @@ public class ChatActivity extends AppCompatActivity {
     private final ChatRepository chatRepository = new ChatRepository();
 
     private final ActivityResultLauncher<String> imagePickerLauncher =
-            registerForActivityResult(new ActivityResultContracts.GetContent(), uri -> {
+             registerForActivityResult(new ActivityResultContracts.GetContent(), uri -> {
                 if (uri != null) sendImageMessage(uri);
             });
 

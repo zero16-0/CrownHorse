@@ -17,7 +17,7 @@ import com.crownhorse.app.utils.LocaleHelper;
 import com.google.android.material.snackbar.Snackbar;
 import com.google.firebase.auth.FirebaseAuth;
 
-public class OnboardingActivity extends AppCompatActivity {
+public class  OnboardingActivity extends AppCompatActivity {
 
     private Spinner spCountry, spCity, spCurrency, spLanguage;
     private Button btnSave;

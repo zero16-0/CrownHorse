@@ -25,7 +25,7 @@ import java.util.List;
 
 import static android.content.Context.MODE_PRIVATE;
 
-public class BookingsFragment extends Fragment {
+public class  BookingsFragment extends Fragment {
 
     private RecyclerView recyclerView;
     private BookingAdapter adapter;

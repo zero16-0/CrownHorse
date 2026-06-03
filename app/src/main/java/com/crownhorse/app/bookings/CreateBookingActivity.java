@@ -30,7 +30,7 @@ import java.util.Calendar;
 import java.util.List;
 import java.util.Locale;
 
-public class CreateBookingActivity extends AppCompatActivity {
+public class  CreateBookingActivity extends AppCompatActivity {
 
     private Spinner spHorse, spService, spTrainer;
     private Button btnDateTime, btnConfirm;

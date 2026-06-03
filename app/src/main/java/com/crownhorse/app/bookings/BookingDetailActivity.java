@@ -18,7 +18,7 @@ import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
 
-public class BookingDetailActivity extends AppCompatActivity {
+public class  BookingDetailActivity extends AppCompatActivity {
 
     private TextView tvStatus, tvDateTime, tvServiceId, tvHorseId;
     private Button btnConfirm, btnReject;

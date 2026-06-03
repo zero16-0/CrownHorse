@@ -17,7 +17,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-public class BookingAdapter extends RecyclerView.Adapter<BookingAdapter.ViewHolder> {
+public class  BookingAdapter extends RecyclerView.Adapter<BookingAdapter.ViewHolder> {
 
     public interface OnBookingClickListener { void onClick(Booking booking); }
 

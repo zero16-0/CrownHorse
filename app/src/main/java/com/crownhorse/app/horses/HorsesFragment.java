@@ -51,7 +51,7 @@ public class HorsesFragment extends Fragment {
         recyclerView = view.findViewById(R.id.recyclerView);
         tvEmpty = view.findViewById(R.id.tvEmpty);
         progressBar = view.findViewById(R.id.progressBar);
-        fab = view.findViewById(R.id.fab);
+         fab = view.findViewById(R.id.fab);
         currentUid = FirebaseAuth.getInstance().getUid();
 
         recyclerView.setLayoutManager(new LinearLayoutManager(getContext()));
